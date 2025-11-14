@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>室內設計作品集 - Designer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>室內設計作品集</h1>
+        <p>Interior Design Portfolio</p>
+    </header>
+
+    <section class="about">
+        <h2>關於我</h2>
+        <p>
+            我是一位在台灣的室內設計師，擅長住宅、商業空間、風格規劃，  
+            透過空間重新塑造生活方式與情感。
+        </p>
+    </section>
+
+    <section class="gallery">
+        <h2>作品集</h2>
+        <div class="grid">
+            <div class="item"><img src="https://picsum.photos/600/400?random=1"></div>
+            <div class="item"><img src="https://picsum.photos/600/400?random=2"></div>
+            <div class="item"><img src="https://picsum.photos/600/400?random=3"></div>
+            <div class="item"><img src="https://picsum.photos/600/400?random=4"></div>
+            <div class="item"><img src="https://picsum.photos/600/400?random=5"></div>
+            <div class="item"><img src="https://picsum.photos/600/400?random=6"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 室內設計師作品集</p>
+    </footer>
+</body>
+</html>
